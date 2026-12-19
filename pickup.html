@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pick Up Coffee | Rediseño Buenavista Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#a9c280">
+</head>
+<body data-page="inicio">
+
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div id="site-navbar"></div>
+<div id="site-cart"></div>
+
+<main id="contenido">
+<!-- Sección Hero (Inicio) -->
+    <header id="inicio" class="hero section-reveal" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=2000'); background-size: cover; background-position: center;">
+        <div class="hero-content glass-heavy">
+            <h1 class="hero-title">El café perfecto<br>lo diseñas tú.</h1>
+            <p class="hero-subtitle">Descubre la sucursal Buenavista y pide a domicilio con nuestra nueva experiencia interactiva.</p>
+            <div class="hero-buttons">
+                <a href="#arma-tu-bebida" class="btn-primary">Armar mi bebida</a>
+                <a href="menu.html" class="btn-light">Ver menú</a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Categorías del menú (cada una lleva a su ancla en menu.html) -->
+    <section class="cats-section"><div class="container"><div class="section-header"><h2>Menú</h2><p>Elige una categoría y ve directo a tus favoritos.</p></div><div class="cats"><a class="cat-circle" href="menu.html#favoritos"><img src="img/DarkMOcha.jpeg" alt="Favoritos"><span>Favoritos</span></a>
+<a class="cat-circle" href="menu.html#con-espresso"><img src="img/Americano.jpeg" alt="Con Espresso"><span>Con Espresso</span></a>
+<a class="cat-circle" href="menu.html#tapiocas"><img src="img/TapioccaBlackMIlkTea.jpeg" alt="Tapiocas"><span>Tapiocas</span></a>
+<a class="cat-circle" href="menu.html#matcha"><img src="img/MatchaLatte.jpeg" alt="Matcha"><span>Matcha</span></a>
+<a class="cat-circle" href="menu.html#sin-cafe"><img src="img/chailatte.jpg" alt="Sin Café"><span>Sin Café</span></a>
+<a class="cat-circle" href="menu.html#te-helado"><img src="img/TeHeladoDeLimon.jpeg" alt="Té Helado"><span>Té Helado</span></a></div></div></section>
+
+    <!-- Menú Principal Extendido -->
+    <section id="menu" class="menu-section section-reveal compact-top">
+        <div class="container">
+            <div class="section-header">
+                <h2>El Menú Clásico</h2>
+                <p>Nuestras bases estrella. Pídelas directas o modifícalas en tu receta.</p>
+            </div>
+            <div class="pgrid" id="home-menu" data-cats="con-espresso"></div>
+            <div class="text-center" style="margin-top:40px"><a href="menu.html" class="btn-outline">Ver menú completo</a></div>
+        </div>
+    </section>
+
+    <!-- Bebidas de Temporada -->
+    <section id="temporada" class="seasonal-section section-reveal">
+        <div class="container glass-heavy seasonal-box">
+            <div class="section-header">
+                <h2 style="color: #C62828;">Sabores de Temporada</h2>
+                <p>Especiales por tiempo limitado. Atrévete a probarlos.</p>
+                <a href="menu.html#limited" class="btn-primary">Pruébalas</a>
+            </div>
+            <div class="menu-grid seasonal-grid">
+                <div class="menu-card glass-light special-card">
+                    <div class="menu-img">
+                        <img src="img/GINGERLATTELIMITED.jpeg" alt="Ginger Cookie Latte">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Ginger Cookie Latte</h3>
+                        <p>Latte con jengibre y galleta navideña, en edición especial.</p>
+                        <span class="price">$75.00</span>
+                        <button class="btn-primary add-to-cart-btn" data-name="Ginger Cookie Latte" data-price="75">¡Lo quiero!</button>
+                    </div>
+                </div>
+                <div class="menu-card glass-light special-card">
+                    <div class="menu-img">
+                        <img src="img/TIRAMISULIMITED.jpeg" alt="Tiramisu Latte">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Tiramisu Latte</h3>
+                        <p>Café, cacao y crema al estilo tiramisú, solo por temporada.</p>
+                        <span class="price">$75.00</span>
+                        <button class="btn-primary add-to-cart-btn" data-name="Tiramisu Latte" data-price="75">¡Lo quiero!</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- El Laboratorio Interactivo -->
+    <section id="arma-tu-bebida" class="customizer-section section-reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>El Laboratorio: Crea tu Bebida</h2>
+                <p>Aquí tú eres el barista. Mueve los controles, mira cómo cambia tu bebida y ve el precio al instante. No necesitas hacer cuentas.</p>
+                <ol class="lab-steps"><li><b>1</b> Elige si la quieres caliente o fría.</li><li><b>2</b> Ajusta el café y el jarabe a tu gusto; la leche se acomoda sola.</li><li><b>3</b> Agrega tapioca o azúcar, ponle nombre y llévala a tu carrito.</li></ol>
+            </div>
+
+            <div class="customizer-layout">
+                <!-- Panel de Controles -->
+                <div class="sliders-panel glass">
+
+                    <!-- Recetas rápidas -->
+                    <div class="presets-bar glass-light">
+                        <span class="presets-title">¿No sabes por dónde empezar? Prueba una receta rápida</span>
+                        <div class="presets-buttons">
+                            <button type="button" class="preset-chip" data-preset="mananero">Mañanero</button>
+                            <button type="button" class="preset-chip" data-preset="matcha">Mood Matcha</button>
+                            <button type="button" class="preset-chip" data-preset="dulce">Extra Dulce</button>
+                            <button type="button" class="preset-chip" data-preset="sin_azucar">Sin Azúcar</button>
+                        </div>
+                    </div>
+
+                    <!-- Temperatura -->
+                    <div class="control-group">
+                        <div class="control-labels">
+                            <label>Temperatura</label>
+                        </div>
+                        <div class="temp-toggle">
+                            <input type="radio" id="temp-caliente" name="temperatura" value="Caliente" checked>
+                            <label for="temp-caliente" class="temp-btn caliente">Caliente</label>
+
+                            <input type="radio" id="temp-fria" name="temperatura" value="Fría">
+                            <label for="temp-fria" class="temp-btn fria">Fría</label>
+                        </div>
+                    </div>
+
+                    <!-- Nivel de hielo (solo bebida fría) -->
+                    <div class="control-group ice-control" id="ice-control">
+                        <div class="control-labels">
+                            <label>Nivel de hielo</label>
+                        </div>
+                        <div class="segmented segmented-ice" role="radiogroup" aria-label="Nivel de hielo">
+                            <input type="radio" id="hielo-poco" name="hielo" value="Poco">
+                            <label for="hielo-poco"><span>Poco</span></label>
+                            <input type="radio" id="hielo-normal" name="hielo" value="Normal" checked>
+                            <label for="hielo-normal"><span>Normal</span></label>
+                            <input type="radio" id="hielo-mucho" name="hielo" value="Mucho">
+                            <label for="hielo-mucho"><span>Mucho</span></label>
+                        </div>
+                    </div>
+
+                    <hr class="panel-divider">
+
+                    <!-- Café (tope 40% por salud) -->
+                    <div class="control-group">
+                        <div class="control-labels">
+                            <label for="slider-cafe">Café base</label>
+                            <span class="value limit-warn" id="val-cafe">25%</span>
+                        </div>
+                        <input type="range" id="slider-cafe" data-id="cafe" class="pro-slider" min="0" max="40" step="5" value="25">
+                        <div class="slider-scale"><span>0%</span><span>Máximo 40% para cuidar tu cafeína</span></div>
+                    </div>
+
+                    <!-- Leche (completa el balance) -->
+                    <div class="control-group">
+                        <div class="control-labels flex-wrap">
+                            <div class="label-main">
+                                <label for="tipo-leche">Leche</label>
+                            </div>
+                            <span class="value" id="val-leche">65%</span>
+
+                            <select id="tipo-leche" class="glass-select full-width mt-10">
+                                <option value="Entera">Leche Entera (Incluida)</option>
+                                <option value="Deslactosada">Deslactosada (+$5)</option>
+                                <option value="Almendra">Almendra (+$12)</option>
+                                <option value="Avena">Avena (+$12)</option>
+                            </select>
+                        </div>
+                        <div class="meter" role="img" aria-label="Porcentaje de leche"><div class="meter-fill" id="meter-leche" style="width: 65%;"></div></div>
+                        <div class="slider-scale"><span>La leche llena lo que falta, tú no haces cuentas</span></div>
+                    </div>
+
+                    <!-- Jarabe y sabor (cambia color) -->
+                    <div class="control-group">
+                        <div class="control-labels flex-wrap">
+                            <div class="label-main">
+                                <label for="tipo-jarabe">Jarabe (Sabor)</label>
+                            </div>
+                            <span class="value limit-warn" id="val-jarabe">10%</span>
+
+                            <select id="tipo-jarabe" class="glass-select full-width mt-10">
+                                <option value="sin_sabor" data-color="#E8E8E8">Sin jarabe</option>
+                                <option value="vainilla" data-color="#F3E5AB" selected>Vainilla (+$10)</option>
+                                <option value="matcha" data-color="#88B05E">Matcha (+$15)</option>
+                                <option value="taro" data-color="#9B8EC4">Taro (+$15)</option>
+                                <option value="pumpkin" data-color="#E6833E">Pumpkin (+$15)</option>
+                                <option value="caramelo" data-color="#C28E55">Caramelo (+$10)</option>
+                            </select>
+                        </div>
+                        <input type="range" id="slider-jarabe" data-id="jarabe" class="pro-slider" min="0" max="20" step="5" value="10">
+                        <div class="slider-scale"><span>0%</span><span>Máximo 20% para que no empalague</span></div>
+                    </div>
+
+                    <!-- Tapioca -->
+                    <div class="control-group">
+                        <div class="control-labels">
+                            <label>Tapioca</label>
+                        </div>
+                        <div class="segmented" role="radiogroup" aria-label="Cantidad de tapioca">
+                            <input type="radio" id="tapioca-nada" name="tapioca" value="Nada" checked>
+                            <label for="tapioca-nada"><span>Nada</span><small>Sin cargo</small></label>
+                            <input type="radio" id="tapioca-poca" name="tapioca" value="Poca">
+                            <label for="tapioca-poca"><span>Poca</span><small>+$5</small></label>
+                            <input type="radio" id="tapioca-regular" name="tapioca" value="Regular">
+                            <label for="tapioca-regular"><span>Regular</span><small>+$8</small></label>
+                            <input type="radio" id="tapioca-mucho" name="tapioca" value="Mucho">
+                            <label for="tapioca-mucho"><span>Mucho</span><small>+$12</small></label>
+                        </div>
+                    </div>
+
+                    <!-- Azúcar -->
+                    <div class="control-group">
+                        <div class="control-labels">
+                            <label>Azúcar</label>
+                        </div>
+                        <div class="segmented" role="radiogroup" aria-label="Nivel de azúcar">
+                            <input type="radio" id="azucar-nada" name="azucar" value="Nada">
+                            <label for="azucar-nada"><span>Nada</span></label>
+                            <input type="radio" id="azucar-regular" name="azucar" value="Regular">
+                            <label for="azucar-regular"><span>Regular</span></label>
+                            <input type="radio" id="azucar-normal" name="azucar" value="Normal" checked>
+                            <label for="azucar-normal"><span>Normal</span></label>
+                            <input type="radio" id="azucar-mucha" name="azucar" value="Mucha">
+                            <label for="azucar-mucha"><span>Mucha</span></label>
+                        </div>
+                    </div>
+
+                    <div class="total-indicator">
+                        <span>Tu mezcla suma (café + leche + jarabe):</span>
+                        <strong id="total-sum" class="success-text">100%</strong>
+                    </div>
+                    <div class="balance-bar" role="img" aria-label="Proporción de café, leche y jarabe">
+                        <span class="seg-cafe" id="bar-cafe"></span>
+                        <span class="seg-leche" id="bar-leche"></span>
+                        <span class="seg-jarabe" id="bar-jarabe"></span>
+                    </div>
+                    <div class="balance-legend">
+                        <span><i class="dot dot-cafe"></i>Café <b id="leg-cafe">25%</b></span>
+                        <span><i class="dot dot-leche"></i>Leche <b id="leg-leche">65%</b></span>
+                        <span><i class="dot dot-jarabe"></i>Jarabe <b id="leg-jarabe">10%</b></span>
+                    </div>
+                </div>
+
+                <!-- Panel Derecho: Vasos con formas de objetos -->
+                <div class="visualizer-panel glass">
+                    <h3>Cristalería en Vivo</h3>
+                    <div class="vessels-container">
+
+                        <!-- Cafetera -->
+                        <div class="vessel-wrapper">
+                            <div class="vessel shape-coffeepot">
+                                <div class="liquid liq-cafe" id="liq-cafe" style="height: 25%;"></div>
+                            </div>
+                            <span class="vessel-label">Café</span>
+                        </div>
+
+                        <!-- Botella de Leche -->
+                        <div class="vessel-wrapper">
+                            <div class="vessel shape-bottle">
+                                <div class="liquid liq-leche" id="liq-leche" style="height: 65%;"></div>
+                            </div>
+                            <span class="vessel-label">Leche</span>
+                        </div>
+
+                        <!-- Dispensador Jarabe -->
+                        <div class="vessel-wrapper">
+                            <div class="vessel shape-dispenser">
+                                <div class="liquid liq-jarabe" id="liq-jarabe" style="height: 10%;"></div>
+                            </div>
+                            <span class="vessel-label">Jarabe</span>
+                        </div>
+
+                        <!-- Vaso Tapioca -->
+                        <div class="vessel-wrapper">
+                            <div class="vessel shape-cup">
+                                <div class="liquid liq-tapioca" id="liq-tapioca" style="height: 0%;"></div>
+                            </div>
+                            <span class="vessel-label">Tapioca</span>
+                            <span class="vessel-level" id="lvl-tapioca">Nada</span>
+                        </div>
+
+                        <!-- Tarro de Azúcar -->
+                        <div class="vessel-wrapper">
+                            <div class="vessel shape-jar">
+                                <div class="liquid liq-azucar" id="liq-azucar" style="height: 60%;"></div>
+                            </div>
+                            <span class="vessel-label">Azúcar</span>
+                            <span class="vessel-level" id="lvl-azucar">Normal</span>
+                        </div>
+
+                    </div>
+
+                    <div class="custom-ticket">
+                        <div class="price-breakdown" id="price-breakdown" aria-live="polite"></div>
+                        <div class="ticket-row">
+                            <span>Precio de tu fórmula:</span>
+                            <strong id="dynamic-price">$60.00</strong>
+                        </div>
+                        <button id="add-custom-to-cart" class="btn-primary full-width pulse-btn">Llevar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- EXTRAS: delivery, sustentabilidad, llamados a la acción, blog y suscripción -->
+    <section class="extras"><div class="container">
+        <div class="banner b1"><h2>Tu favorito, hasta tu puerta</h2><p>Pide por DiDi Food, Uber Eats o Rappi.</p><a class="btn-light" href="delivery.html#promociones">Ahora con promo</a></div>
+        <div class="banner b3"><h2>Tu vaso de café tiene una segunda vida…</h2><p>Descubre qué podemos hacer juntos para que cada vaso cuente.</p><a class="btn-light" href="post.html?id=vaso-segunda-vida">Saber más</a></div>
+        <div class="banner-row">
+            <div class="banner b2"><h2>Llenamos tus espacios de sabor</h2><a class="btn-light" href="info.html?p=espacio">Registrarme</a></div>
+            <div class="banner b1"><h2>Únete al equipo</h2><a class="btn-light" href="info.html?p=bolsa">Postularme</a></div>
+        </div>
+    </div></section>
+    <section><div class="container"><div class="section-header"><h2>Del blog</h2></div><div class="bgrid" id="home-blog-grid"></div></div></section>
+    <section><div class="container"><div class="nl-band glass" data-newsletter data-title="Recibe promos y lanzamientos" data-text="Registra tu correo y te llegan las promociones primero."></div></div></section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="data/config.js"></script>
+<script src="data/menu.js"></script>
+<script src="data/blog.js"></script>
+<script src="js/vendor/qrcode.js"></script>
+<script src="js/site.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

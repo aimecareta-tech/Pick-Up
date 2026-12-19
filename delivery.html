@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery y Promociones | Pick Up Coffee</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#a9c280">
+</head>
+<body data-page="delivery">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div id="site-navbar"></div>
+<div id="site-cart"></div>
+<main id="contenido" class="page-top">
+<div class="container"><h1 class="page-title">Tu favorito hasta tu puerta</h1>
+<div class="platforms"><div class="platform glass-light"><h3>DiDi Food</h3><a class="btn-primary" data-app="didi" target="_blank" rel="noopener noreferrer" href="#">Ordenar</a></div>
+<div class="platform glass-light"><h3>Uber Eats</h3><a class="btn-primary" data-app="uber" target="_blank" rel="noopener noreferrer" href="#">Ordenar</a></div>
+<div class="platform glass-light"><h3>Rappi</h3><a class="btn-primary" data-app="rappi" target="_blank" rel="noopener noreferrer" href="#">Ordenar</a></div></div>
+<h2 class="text-center" style="margin-bottom:24px">Prueba nuestros favoritos</h2>
+<div class="fav-grid">
+<article class="fav glass-light"><div class="menu-img"><img src="img/caramelMachiato.jpeg" alt="Caramel Macchiato"></div><h3>Caramel Macchiato</h3><button class="btn-outline add-to-cart-btn" data-name="Caramel Macchiato (Chico)" data-price="49">Agregar · $49</button></article>
+<article class="fav glass-light"><div class="menu-img"><img src="img/MatchaLatte.jpeg" alt="Matcha Latte"></div><h3>Matcha Latte</h3><button class="btn-outline add-to-cart-btn" data-name="Matcha Latte (Chico)" data-price="45">Agregar · $45</button></article>
+<article class="fav glass-light"><div class="menu-img"><img src="img/DarkMOcha.jpeg" alt="Dark Mocha"></div><h3>Dark Mocha</h3><button class="btn-outline add-to-cart-btn" data-name="Dark Mocha (Chico)" data-price="49">Agregar · $49</button></article></div>
+<h2 class="text-center" id="promociones" style="margin:50px 0 8px;scroll-margin-top:110px">Promociones</h2>
+<p class="text-center" style="margin-bottom:10px">Promos exclusivas según la app que elijas.</p>
+<section class="promo-sec" id="didi"><h2>DiDi Food</h2><div class="promo-grid" id="promo-didi"></div></section>
+<section class="promo-sec" id="uber"><h2>Uber Eats</h2><div class="promo-grid" id="promo-uber"></div></section>
+<section class="promo-sec" id="rappi"><h2>Rappi</h2><div class="promo-grid" id="promo-rappi"></div></section>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="data/config.js"></script>
+<script src="js/vendor/qrcode.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
